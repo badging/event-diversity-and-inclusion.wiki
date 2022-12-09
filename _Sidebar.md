@@ -1,5 +1,5 @@
 ## [Introduction](./Introduction)
-## [History of DEI Badging Initiative](./History-of-DEI-Badging-Initiative)
+## [History of DEI Badging Initiative](./wiki/History-of-DEI-Badging-Initiative)
 ## [What is DEI Badging](./What-is-DEI-Badging)
 ## [Why DEI Badging](./Why-DEI-Badging)
 ## [Goals of DEI Badging](./Goals-of-DEI-Badging)
